@@ -22,11 +22,17 @@ PapularTool can be accessed through a normal internet browser without requiring 
 
 The browser-based format also makes the website accessible across different devices. Visitors can use desktop computers, laptops, smartphones, or tablets to access publicly available pages on the domain.
 
-References
+## References
 [TheJavaSea.me Leaks AIO TLP370](https://papulartool.com/thejavasea-me-leaks-aio-tlp370/)
+
 [Cilxarhu677 Moisturizer Product](https://papulartool.com/cilxarhu677-moisturizer-product/)
+
 [Valplekar](https://papulartool.com/valplekar/)
+
 [Xuzhanikanoz3 2.5.0](https://papulartool.com/xuzhanikanoz3-2-5-0/)
+
 [Veganovies.com](https://papulartool.com/veganovies-com/)
+
 [CricFooty](https://papulartool.com/cricfooty/)
+
 [SydneyBeeyxo](https://papulartool.com/sydneebeeyxo/)
